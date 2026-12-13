@@ -2,6 +2,7 @@ export const skills = [
   { id: 1, name: "HTML & CSS" },
   { id: 2, name: "JavaScript" },
   { id: 3, name: "React" },
+  { id: 4, name: "Python"},
 ];
 
 export const projects = [
