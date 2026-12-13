@@ -7,7 +7,7 @@ export default function Navbar({ dark, onToggle }) {
 
   return (
     <nav className="sticky top-0 flex flex-wrap items-center justify-between gap-2 bg-white p-4 shadow dark:bg-slate-800">
-      <a href="#home" className="font-bold">Your Name</a>
+      <a href="#home" className="font-bold">Akeem Alvarez</a>
       <div className="flex gap-3">
         <button onClick={onToggle}>{dark ? "Light" : "Dark"} mode</button>
         <button className="md:hidden" onClick={() => setOpen(!open)}>Menu</button>
