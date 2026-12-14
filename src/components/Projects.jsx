@@ -23,7 +23,7 @@ export default function Projects() {
     <section id="projects" className="scroll-mt-20 py-12">
       <h2 className="text-2xl font-bold">Projects</h2>
       <div className="my-4 flex gap-2">
-        {["All", "Java", "???"].map((c) => (
+        {["All", "Java", "Design"].map((c) => (
           <button key={c} onClick={() => setCategory(c)}
             className={`rounded border px-3 py-1 ${category === c ? "bg-indigo-600 text-white" : ""}`}>
             {c}
