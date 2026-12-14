@@ -23,7 +23,7 @@ export const skills = [
 
 export const projects = [
   { id: 1, title: "USERDES", category: "Design",
-    description: "Tracking app made with Figma Make", tags: ["Figma"], link: "https://www.figma.com/make/3RWBicsiKIsSX3Pin7WEHf/Cineaste?t=xjJuXoEMqeOomZMK-1" },
+    description: "Tracking app made with Figma Make.", tags: ["Figma"], link: "https://www.figma.com/make/3RWBicsiKIsSX3Pin7WEHf/Cineaste?t=xjJuXoEMqeOomZMK-1" },
   { id: 2, title: "Currency Converter", category: "Java",
     description: "A simple currency converter application made in Java.", tags: ["Java"], link: "https://github.com/SaladStorm/The-Ghost-Project-Finals" },
 ];
