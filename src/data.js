@@ -22,6 +22,8 @@ export const skills = [
 ];
 
 export const projects = [
+  { id: 1, title: "USERDES Redesign", category: "Design",
+    description: "Describe your project.", tags: ["Figma"], link: "#" },
   { id: 2, title: "Currency Converter", category: "Java",
     description: "A simple currency converter application made in Java.", tags: ["Java"], link: "https://github.com/SaladStorm/The-Ghost-Project-Finals" },
 ];
