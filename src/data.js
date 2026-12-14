@@ -1,17 +1,3 @@
-export const skills = [
-  { id: 1, name: "HTML & CSS" },
-  { id: 2, name: "JavaScript" },
-  { id: 3, name: "React" },
-  { id: 4, name: "Python"},
-];
-
-export const projects = [
-  { id: 1, title: "USERDES Redesign", category: "Design",
-    description: "Describe your project.", tags: ["Figma"], link: "#" },
-  { id: 2, title: "WebProg Activity", category: "Web",
-    description: "Describe your project.", tags: ["React"], link: "#" },
-];
-
 import { FaGithub, FaLinkedin, FaInstagram, FaFacebook } from "react-icons/fa6";
 import { SiMicrosoftoutlook } from "react-icons/si";
 
@@ -26,4 +12,18 @@ export const contactLinks = [
     icon: FaFacebook, hover: "hover:text-blue-500", external: true },
   { id: 5, label: "Outlook", href: "mailto:abalvarez@student.apc.edu.ph",
     icon: SiMicrosoftoutlook, hover: "hover:text-sky-600", external: false },
+];
+
+export const skills = [
+  { id: 1, name: "HTML & CSS" },
+  { id: 2, name: "JavaScript" },
+  { id: 3, name: "React" },
+  { id: 4, name: "Python"},
+];
+
+export const projects = [
+  { id: 1, title: "USERDES Redesign", category: "Design",
+    description: "Describe your project.", tags: ["Figma"], link: "#" },
+  { id: 2, title: "WebProg Activity", category: "Web",
+    description: "Describe your project.", tags: ["React"], link: "#" },
 ];
