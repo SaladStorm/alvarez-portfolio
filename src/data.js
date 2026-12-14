@@ -11,3 +11,19 @@ export const projects = [
   { id: 2, title: "WebProg Activity", category: "Web",
     description: "Describe your project.", tags: ["React"], link: "#" },
 ];
+
+import { FaGithub, FaLinkedin, FaInstagram, FaFacebook } from "react-icons/fa6";
+import { SiMicrosoftoutlook } from "react-icons/si";
+
+export const contactLinks = [
+  { id: 1, label: "GitHub", href: "https://github.com/SaladStorm",
+    icon: FaGithub, hover: "hover:text-slate-500", external: true },
+  { id: 2, label: "LinkedIn", href: "https://www.linkedin.com/in/akeem-alvarez-052519382/",
+    icon: FaLinkedin, hover: "hover:text-blue-600", external: true },
+  { id: 3, label: "Instagram", href: "https://www.instagram.com/saladstorm/",
+    icon: FaInstagram, hover: "hover:text-pink-500", external: true },
+  { id: 4, label: "Facebook", href: "https://www.facebook.com/Salad.Storm",
+    icon: FaFacebook, hover: "hover:text-blue-500", external: true },
+  { id: 5, label: "Outlook", href: "mailto:abalvarez@student.apc.edu.ph",
+    icon: SiMicrosoftoutlook, hover: "hover:text-sky-600", external: false },
+];
