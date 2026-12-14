@@ -1,5 +1,5 @@
 import { FaGithub, FaLinkedin, FaInstagram, FaFacebook } from "react-icons/fa6";
-import { SiMicrosoftoutlook } from "react-icons/si";
+import { PiMicrosoftOutlookLogoFill } from "react-icons/pi";
 
 export const contactLinks = [
   { id: 1, label: "GitHub", href: "https://github.com/SaladStorm",
@@ -11,7 +11,7 @@ export const contactLinks = [
   { id: 4, label: "Facebook", href: "https://www.facebook.com/Salad.Storm",
     icon: FaFacebook, hover: "hover:text-blue-500", external: true },
   { id: 5, label: "Outlook", href: "mailto:abalvarez@student.apc.edu.ph",
-    icon: SiMicrosoftoutlook, hover: "hover:text-sky-600", external: false },
+  icon: PiMicrosoftOutlookLogoFill, hover: "hover:text-sky-600", external: false },
 ];
 
 export const skills = [
